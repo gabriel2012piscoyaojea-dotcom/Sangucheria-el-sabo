@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanguchería El Sabor</title>
+  <style>
+    :root{
+      --rojo:#e63946;
+      --amarillo:#ffba08;
+      --ocre:#f4a261;
+      --fondo:#fff3e0;
+      --texto:#333;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: Inter, system-ui, -apple-system, Arial, sans-serif;
+      margin:0; color:var(--texto); scroll-behavior:smooth;
+      background:url('https://image.pollinations.ai/prompt/patron%20panes%20bebidas%20fondo%20divertido%20ilustracion') center/cover fixed no-repeat;
+    }
+    body::before{
+      content:'';position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(255,243,224,0.85);backdrop-filter:blur(6px);z-index:-1;
+    }
+
+    header{
+      background:linear-gradient(90deg,var(--rojo),#ff6b6b);
+      color:white;text-align:center;padding:2.4rem 1rem 1.6rem;position:relative;
+      border-bottom:5px solid var(--amarillo);
+    }
+    header img.logo{width:130px;height:auto;display:block;margin:0 auto 0.8rem;border-radius:50%;box-shadow:0 4px 12px rgba(0,0,0,0.25)}
+    header h1{margin:0;font-size:1.8rem}
+    header p{margin:6px 0 0;opacity:0.95}
+
+    nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:center;gap:1.6rem;padding:0.9rem 1rem;background:rgba(241,250,238,0.96);backdrop-filter:blur(10px);box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1200}
+    nav a{color:#1d3557;text-decoration:none;font-weight:700;font-size:1.05rem;padding:6px 8px;border-radius:8px}
+    nav a:hover{color:var(--ocre);background:rgba(255,255,255,0.6)}
+
+    main{max-width:1100px;margin:0 auto;padding:7rem 1rem 4rem}
+    section{margin:1.2rem 0;padding:1.4rem;background:rgba(255,255,255,0.7);backdrop-filter:blur(4px);border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    section h2{color:var(--rojo);margin:0 0 0.6rem;display:flex;align-items:center;gap:0.6rem}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .card{background:rgba(255,255,255,0.85);border-radius:16px;padding:1rem;box-shadow:0 8px 20px rgba(0,0,0,0.08);backdrop-filter:blur(4px);text-align:center;transition:transform 0.3s ease,box-shadow 0.3s ease}
+    .card:hover{transform:scale(1.05);box-shadow:0 12px 24px rgba(0,0,0,0.15)}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:12px;box-shadow:0 3px 8px rgba(0,0,0,0.15)}
+
+    .contacto{text-align:center;font-size:1.1rem}
+    .contacto strong{display:block;margin:0.6rem 0;font-size:1.2rem;color:#1d3557}
+    .whatsapp{display:inline-block;margin-top:0.8rem;background:linear-gradient(90deg,#25D366,#1ebc57);color:white;padding:0.9rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,0.15)}
+    .llamada{display:inline-block;margin-top:1rem;color:var(--rojo);font-weight:700;text-decoration:underline;font-size:1.1rem}
+
+    footer{text-align:center;padding:1.2rem;background:#1d3557;color:white;margin-top:2rem;border-top:5px solid var(--amarillo)}
+
+    @media(max-width:520px){header{padding:1.6rem 1rem 1rem}header img.logo{width:100px}.card img{height:140px}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#historia">Nuestra Historia</a>
+    <a href="#menu">Menú</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <header>
+    <img src="https://image.pollinations.ai/prompt/logo%20sangucheria%20profesional%20moderno%20colores%20calidos" alt="Logo Sanguchería" class="logo">
+    <h1>🥪 Sanguchería El Sabor</h1>
+    <p>Comida casera, pasión local y sabor que cuenta historias</p>
+  </header>
+
+  <main>
+    <section id="historia">
+      <h2>📖 Nuestra Historia</h2>
+      <p>Debido a un proyecto escolar hemos creado este proyecto de increíbles sánguches, no solo para sacarnos buena nota, sino para hacer un emprendimiento y saber cómo funciona una empresa o como es tener algo así, y por ahora esto es nuestra historia ¡Esto y mucho más!</p>
+    </section>
+
+    <section id="menu">
+      <h2>🍽 Menú</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/sandwich%20peruano%20jamon%20del%20pais%20salsa%20criolla%20ilustracion%20digital" alt="El Clásico">
+          <h3>🥪 El Clásico del Sabor</h3>
+          <p>Pan con jamón del país y salsa criolla — <strong>S/ 12.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/verduras%20grilladas%20queso%20derretido%20sandwich%20ilustracion" alt="Veggie Boom">
+          <h3>🥗 Veggie Boom</h3>
+          <p>Verduras grilladas, queso derretido y salsa secreta — <strong>S/ 10.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/sandwich%20jamon%20pollo%20queso%20papas%20fritas%20gaseosa%20ilustracion" alt="Combo Full Sabor">
+          <h3>🍟 Combo Full Sabor</h3>
+          <p>Sánguche + Papas + Refresco — <strong>S/ 18.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/pan%20con%20chicharron%20camote%20cebolla%20tamal%20cafe%20pasado%20ilustracion%20digital%20profesional" alt="Combo Ibai">
+          <h3>🔥 Combo Ibai</h3>
+          <p>Pan con chicharrón, tamal y café pasado — <strong>S/ 20.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/triple%20carne%20queso%20derretido%20lechuga%20sandwich%20ilustracion" alt="Carne XL">
+          <h3>🍔 Carne XL</h3>
+          <p>Triple carne, queso derretido y lechuga — <strong>S/ 22.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/sandwich%20pescado%20crocante%20salsa%20tartara%20ilustracion" alt="Pescado Power">
+          <h3>🐟 Pescado Power</h3>
+          <p>Pescado crocante con salsa tártara — <strong>S/ 16.00</strong></p>
+        </article>
+        <article class="card">
+          <img src="https://image.pollinations.ai/prompt/sandwich%20pan%20crocante%20queso%20derretido%20ilustracion%20profesional" alt="Queso Loco">
+          <h3>🧀 Queso Loco</h3>
+          <p>Pan crocante, mezcla de quesos y bebida — <strong>S/ 14.00</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>📬 Contacto y Pedidos</h2>
+      <div class="contacto">
+        <p>¿Antojo? ¡Llama y recibe tu sánguche en minutos!</p>
+        <strong>📞 954 764 692</strong>
+        <a class="whatsapp" href="https://wa.me/51954764692" target="_blank" rel="noopener">📲 Pedir por WhatsApp</a>
+        <a href="tel:+51954764692" class="llamada">📞 Llamar ahora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sanguchería El Sabor — Proyecto escolar y emprendimiento local</p>
+  </footer>
+</body>
+</html>
+
+
+{"updates":[{"pattern":".*","multiple":true,"replacement":"<!DOCTYPE html>\n<html lang="es">\n<head>\n  <meta charset="UTF-8" />\n  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n  <title>Sanguchería El Sabor</title>\n  <style>\n    :root{\n      --rojo:#e63946;\n      --amarillo:#ffba08;\n      --ocre:#f4a261;\n      --fondo:#fff3e0;\n      --texto:#333;\n    }\n    *{box-sizing:border-box}\n    body{\n      font-family: Inter, system-ui, -apple-system, Arial, sans-serif;\n      margin:0; background:var(--fondo); color:var(--texto); scroll-behavior:smooth;\n    }\n\n    header{\n      background:linear-gradient(90deg,var(--rojo),#ff6b6b);\n      color:white; text-align:center; padding:5rem 1rem 1.4rem; position:relative;\n    }\n    .logo-img{ width:140px; display:block; margin:0 auto 0.
